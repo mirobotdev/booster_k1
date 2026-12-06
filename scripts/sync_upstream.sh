@@ -6,6 +6,11 @@
 set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
+git update-index -q --refresh || true
+if ! git diff-index --quiet HEAD --; then
+  echo "Commit or stash local changes before syncing." >&2
+  exit 1
+fi
 
 BRANCH=main
 SUBTREES=(booster_robotics_sdk booster_gym booster_train booster_deploy)
