@@ -29,21 +29,25 @@ open("platform.yaml", "w").write(text)
 PY
 }
 
+declare -A SHAS
 for r in "${SUBTREES[@]}"; do
   url="https://github.com/BoosterRobotics/$r"
   sha=$(git ls-remote "$url" "refs/heads/$BRANCH" | cut -f1)
   echo "== $r @ ${sha:0:7}"
   git subtree pull --prefix="upstream/$r" "$url" "$BRANCH" --squash \
     -m "Sync upstream/$r with BoosterRobotics/$r@${sha:0:7}"
-  set_commit "$r" "$sha"
+  SHAS["$r"]=$sha
 done
 
 for r in "${SUBMODULES[@]}"; do
   git submodule update --init --remote "upstream/$r"
   sha=$(git -C "upstream/$r" rev-parse HEAD)
   echo "== $r @ ${sha:0:7} (submodule)"
-  set_commit "$r" "$sha"
+  SHAS["$r"]=$sha
 done
+
+# Update platform.yaml only after all subtree pulls (they need a clean tree).
+for r in "${!SHAS[@]}"; do set_commit "$r" "${SHAS[$r]}"; done
 
 git add platform.yaml upstream
 if ! git diff --cached --quiet; then
