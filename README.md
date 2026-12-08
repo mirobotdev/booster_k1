@@ -30,7 +30,7 @@ git submodule update --init --recursive
 | `upstream/booster_deploy` | [BoosterRobotics/booster_deploy](https://github.com/BoosterRobotics/booster_deploy) | Run the same policy code in simulation and on the real robot | Apache-2.0 | Copied (subtree) |
 | `upstream/robocup_demo` | [BoosterRobotics/robocup_demo](https://github.com/BoosterRobotics/robocup_demo) | Official T1/K1 RoboCup stack: vision, brain, game controller | Apache-2.0 | Linked (submodule; uses Git LFS) |
 | `upstream/booster_assets` | [BoosterRobotics/booster_assets](https://github.com/BoosterRobotics/booster_assets) | Robot descriptions (URDF/MJCF, meshes) and motion data | BSD-3-Clause | Linked (submodule; ~320 MB) |
-| `upstream/booster_robotics_sdk_ros2` | [BoosterRobotics/booster_robotics_sdk_ros2](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2) | ROS 2 messages and services for robot control | Not yet declared upstream | Linked only (submodule) |
+| `upstream/booster_robotics_sdk_ros2` | [BoosterRobotics/booster_robotics_sdk_ros2](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2) | ROS 2 messages and services for robot control | Apache-2.0 | Copied (subtree) |
 | `roko/` | — | MiRobot's ROKO integration for K1 | Apache-2.0 | MiRobot code |
 
 `platform.yaml` is the machine-readable version of this table that ROKO reads.

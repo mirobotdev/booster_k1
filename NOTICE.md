@@ -15,6 +15,7 @@ This repository contains software developed by MiRobot Global Pty Ltd, licensed 
 | `upstream/booster_gym` | https://github.com/BoosterRobotics/booster_gym | © 2024 Booster Robotics Technology Co., Ltd | Apache-2.0 (`upstream/booster_gym/LICENSE`) |
 | `upstream/booster_train` | https://github.com/BoosterRobotics/booster_train | © 2025 Booster Robotics Technology Co., Ltd | Apache-2.0 (`upstream/booster_train/LICENSE`) |
 | `upstream/booster_deploy` | https://github.com/BoosterRobotics/booster_deploy | © 2025 Booster Robotics Technology Co., Ltd | Apache-2.0 (`upstream/booster_deploy/LICENSE`) |
+| `upstream/booster_robotics_sdk_ros2` | https://github.com/BoosterRobotics/booster_robotics_sdk_ros2 | © Booster Robotics Technology Co., Ltd | Apache-2.0 (`upstream/booster_robotics_sdk_ros2/LICENSE`); `booster_ros2_interface/package.xml` declares MIT |
 
 `booster_robotics_sdk` builds on eProsima Fast DDS (https://github.com/eProsima/Fast-DDS, Apache-2.0).
 
@@ -24,7 +25,6 @@ This repository contains software developed by MiRobot Global Pty Ltd, licensed 
 |---|---|---|
 | `upstream/robocup_demo` | https://github.com/BoosterRobotics/robocup_demo | Apache-2.0 |
 | `upstream/booster_assets` | https://github.com/BoosterRobotics/booster_assets | BSD-3-Clause |
-| `upstream/booster_robotics_sdk_ros2` | https://github.com/BoosterRobotics/booster_robotics_sdk_ros2 | No licence declared upstream as of 2026-12-07 |
 
 ## Modifications
 
